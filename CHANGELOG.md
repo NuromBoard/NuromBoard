@@ -1,6 +1,6 @@
-# 更新日志 · Release notes
+# Release notes · 更新日志
 
-[国内版完整记录](https://nurom.cn/changelog) · [Global release history](https://nurom.app/changelog) · [中文主页](./README.md) · [English](./README_EN.md)
+[国内版完整记录](https://nurom.cn/changelog) · [Global release history](https://nurom.app/changelog) · [中文主页](./README_ZH.md) · [English](./README.md)
 
 ## 2026-12-25 · PPTX 翻页 · Slide navigation
 
