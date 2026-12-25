@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 国内版官方支持
+    url: https://nurom.cn/contact-us
+    about: 账号、订单和隐私问题请单独联系支持团队。
+  - name: NuromBoard support
+    url: https://nurom.app/contact-us
+    about: Get private help with account, billing, or privacy questions.

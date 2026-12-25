@@ -1,0 +1,30 @@
+name: "问题报告 · Bug report"
+description: "报告可以复现的问题 · Report an unexpected result"
+body:
+  - type: markdown
+    attributes:
+      value: "此处公开可见，请勿提交私人文档或访问凭证。 This form is public. Omit private files and credentials."
+  - type: textarea
+    id: field-0
+    attributes:
+      label: "平台及版本 · Platform and version"
+    validations:
+      required: true
+  - type: textarea
+    id: field-1
+    attributes:
+      label: "复现步骤 · Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "预期结果 · Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: field-3
+    attributes:
+      label: "实际结果 · Actual result"
+    validations:
+      required: true

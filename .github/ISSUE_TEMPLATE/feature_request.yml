@@ -1,0 +1,24 @@
+name: "功能建议 · Feature request"
+description: "分享你的使用场景 · Suggest an improvement"
+body:
+  - type: markdown
+    attributes:
+      value: "此处公开可见，请勿提交私人文档或访问凭证。 This form is public. Omit private files and credentials."
+  - type: textarea
+    id: field-0
+    attributes:
+      label: "想完成的任务 · What are you trying to do?"
+    validations:
+      required: true
+  - type: textarea
+    id: field-1
+    attributes:
+      label: "遇到的困难 · What gets in the way?"
+    validations:
+      required: true
+  - type: textarea
+    id: field-2
+    attributes:
+      label: "期望的操作 · How should it work?"
+    validations:
+      required: true
